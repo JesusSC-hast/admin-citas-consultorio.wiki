@@ -9,9 +9,9 @@ Admin Citas Consultorio es una aplicación desarrollada en Java que simula un si
 
 ## Proyecto
 
-### Diagrama de Flujo
+### Diagrama de Flujo (Mejorado)
 
-![Diagrama de flujo drawio](https://github.com/JesusSC-hast/admin-citas-consultorio/assets/128650738/f07105eb-4a03-4288-b02e-8b1368fba049)
+![d_TbOfmwBo](https://github.com/JesusSC-hast/admin-citas-consultorio/assets/128650738/e9884a45-df18-4a3c-ab29-4cf34f384b1a)
 
 
 ### Descripción de Clases
@@ -63,4 +63,6 @@ Admin Citas Consultorio es una aplicación desarrollada en Java que simula un si
 - **Métodos:**
   - `autenticar(String id, String password)`: Verifica si las credenciales del administrador son correctas.
 
+### Diagrama de clases
 
+![d_KhblJNSp](https://github.com/JesusSC-hast/admin-citas-consultorio/assets/128650738/cfe44e8a-18f5-4e08-9c4a-edb7ac0a9062)
